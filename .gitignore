@@ -1,0 +1,82 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# API Keys and Secrets
+*.key
+*.pem
+secrets/
+credentials/
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Output files
+output/
+results/
+reports/
+*.json
+*.csv
+*.pdf
+
+# Cache
+.cache/
+cache/
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*~
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Build files
+dist/
+build/
+*.min.js
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Session data
+sessions/
+
+# Backups
+*.backup
+*.bak
+
+# Research outputs (keep these private)
+research_output_*/
+phase*-results-*/
+phase*-report-*/
+
+# Debug files
+*.debug
+debug/
+
+# Local configuration overrides
+config.local.js
+settings.local.json
